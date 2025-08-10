@@ -1,0 +1,8 @@
+Hello Yash / HR Team —
+I have completed the short assignment. Here are the links to my submission files:
+- Google Doc / Word: (upload the provided `HighScores_assignment_<YourName>.docx` to Google Drive and paste the shareable link here)
+- GitHub repo: (upload the files to your GitHub repo and paste the repo link here)
+
+Please let me know if you would like any edits.
+Thanks,
+<Your Name>

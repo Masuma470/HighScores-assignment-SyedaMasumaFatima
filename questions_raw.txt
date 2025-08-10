@@ -1,0 +1,38 @@
+@title Riverside Outfit Choices
+@description Count the number of possible outfits given hat and shoe options
+
+@question Each student at Riverside High chooses **1 hat** and **1 pair of shoes** for the school play. The options available are listed below.
+Hats: Navy, Gray, Red, White, Green (5 total). Shoes: Black, Brown, White, Tan (4 total).
+How many different outfits (hat + shoes) are possible?
+@instruction Choose the correct option
+@difficulty easy
+@Order 1
+@option Nine
+@option Ten
+@option Fifteen
+@@option Twenty
+@option Twenty-five
+@explanation Multiply the number of hat options (5) by the number of shoe options (4). So, $5\times4=20$ different outfits.
+@subject Quantitative Math
+@unit Data Analysis & Probability
+@topic Counting & Arrangement Problems
+@plusmarks 1
+
+
+@title Packaged Spheres Dimensions
+@description Find the dimensions of a rectangular package containing tightly packed balls
+
+@question The top view of a rectangular package holding **8 tightly packed balls** is shown. Each ball has a radius of \(3\) centimeters. The balls are arranged in two rows of four (tight grid packing). Which of the following is closest to the package's dimensions in centimeters (height × width × length)?
+@instruction Choose the correct option
+@difficulty moderate
+@Order 2
+@option \(3 \times 6 \times 8\)
+@@option \(6 \times 12 \times 24\)
+@option \(6 \times 8 \times 12\)
+@option \(12 \times 12 \times 24\)
+@option \(6 \times 24 \times 36\)
+@explanation Each ball has diameter $2r=6$ cm. For 4 balls along the length: length = $4\times6=24$ cm. For 2 rows: width = $2\times6=12$ cm. Height is one diameter = $6$ cm. So dimensions are $6\times12\times24$ cm.
+@subject Quantitative Math
+@unit Geometry and Measurement
+@topic Area & Volume
+@plusmarks 1
